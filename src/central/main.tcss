@@ -1,0 +1,41 @@
+Label {
+    content-align: right middle;
+    width: 10;
+}
+
+HorizontalGroup {
+    margin: 1 2;
+}
+
+Input {
+    border: none;
+    height: 1;
+    padding: 0;
+}
+
+.nome {
+    width: 1fr;
+}
+
+.email {
+    min-width: 30;
+    width: auto;
+}
+
+.celular {
+    width: 22;
+}
+
+.cpf {
+    width: 15;
+}
+
+Button {
+    border: none;
+    height: 1;
+    margin: 0 2;
+}
+
+.botoes {
+    align: right middle;
+}
