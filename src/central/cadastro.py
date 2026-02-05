@@ -27,84 +27,7 @@ class FormularioCNPJ(App):
     """Um aplicativo Textual para cadastro de CNPJ."""
 
     BINDINGS = [("q", "request_quit", "Encerrar")]
-    CSS = """
-    QuitScreen {
-        align: center middle;
-    }
-    #dialog {
-        grid-size: 2;
-        grid-gutter: 1 2;
-        grid-rows: 1fr 3;
-        padding: 0 1;
-        width: 60;
-        height: 11;
-        border: thick $background 80%;
-        background: $surface;
-    }
-    #question {
-        column-span: 2;
-        height: 1fr;
-        width: 1fr;
-        content-align: center middle;
-    }
-    Button {
-        width: 100%;
-    }
-    Screen {
-        align: center middle;
-    }
-    #form-container {
-        width: 80%;
-        height: auto;
-        border: solid green;
-        padding: 1 2;
-        background: $surface;
-    }
-    Label {
-        margin-top: 1;
-        text-style: bold;
-        margin-bottom: 1;
-    }
-    Horizontal {
-        margin-bottom: 1;
-    }
-    Input {
-        margin-bottom: 1;
-        border: tall $background-lighten-3;
-    }
-    Input:focus {
-        border: tall $accent;
-    }
-    #btn-salvar {
-        margin-top: 2;
-        width: 100%;
-        background: darkgreen;
-    }
-    #numero {
-        width: 15;
-    }
-    #complemento {
-        width: 35;
-    }
-    #bairro {
-        width: 45;
-    }
-    #cidade {
-        width: 55;
-    }
-    #uf {
-        width: 10;
-    }
-    #cep {
-        width: 20;
-    }
-    #telefone {
-        width: 25;
-    }
-    #email {
-        width: 45;
-    }
-    """
+    CSS_PATH = "cadastro.tcss"
 
     def compose(self):
         yield Header(show_clock=True)
@@ -136,7 +59,9 @@ class FormularioCNPJ(App):
     def on_button_pressed(self, event):
         if event.button.id == "btn-salvar":
             # Aqui você extrairia os dados: self.query_one("#cnpj").value
-            self.notify("Cadastro enviado com sucesso!", title="Sistema CNPJ")
+            self.notify("Cadastro enviado com sucesso!",
+                        title="Sistema CNPJ",
+                        timeout=5)
 
     def action_request_quit(self):
         def check_quit(quit):

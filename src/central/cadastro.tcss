@@ -1,0 +1,76 @@
+QuitScreen {
+    align: center middle;
+}
+#dialog {
+    grid-size: 2;
+    grid-gutter: 1 2;
+    grid-rows: 1fr 3;
+    padding: 0 1;
+    width: 60;
+    height: 11;
+    border: thick $background 80%;
+    background: $surface;
+}
+#question {
+    column-span: 2;
+    height: 1fr;
+    width: 1fr;
+    content-align: center middle;
+}
+Button {
+    width: 100%;
+}
+Screen {
+    align: center middle;
+}
+#form-container {
+    width: 80%;
+    height: auto;
+    border: solid green;
+    padding: 1 2;
+    background: $surface;
+}
+Label {
+    margin-top: 1;
+    text-style: bold;
+    margin-bottom: 1;
+}
+Horizontal {
+    margin-bottom: 1;
+}
+Input {
+    margin-bottom: 1;
+    border: tall $background-lighten-3;
+}
+Input:focus {
+    border: tall $accent;
+}
+#btn-salvar {
+    margin-top: 2;
+    width: 100%;
+    background: darkgreen;
+}
+#numero {
+    width: 15;
+}
+#complemento {
+    width: 35;
+}
+#bairro {
+    width: 45;
+}
+#cidade {
+    width: 55;
+}
+#uf {
+    width: 10;
+}
+#cep {
+    width: 20;
+}
+#telefone {
+    width: 25;
+}
+#email {
+    width: 45;
+}
